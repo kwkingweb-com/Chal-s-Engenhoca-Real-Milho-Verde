@@ -1,0 +1,33 @@
+ENGENHOCA REAL — CHALÉS E RESTAURANTE
+Proposta de site da King Web para Milho Verde, Serro – MG
+
+Para visualizar no computador
+
+Extraia o ZIP e abra index.html em um navegador atualizado. Mantenha as seis páginas lado a lado com a pasta assets. O site funciona em HTML, CSS e JavaScript, sem precisar de PHP ou banco de dados. As páginas, fotos e fontes funcionam localmente. Rotas, fontes externas de informação e contatos dependem de conexão ou aplicativos compatíveis.
+
+Páginas
+
+index.html         Página inicial e carrossel
+acomodacoes.html   Quartos, consultas de diárias e dúvidas frequentes
+restaurante.html   Fotos da cozinha, pratos, endereço e contato
+galeria.html       Filtros e visualização ampliada das fotos
+localizacao.html   Rota pelo Google Maps, endereço e dicas do distrito
+reservas.html      Consultas para os chalés e o restaurante
+
+Arquivos
+
+assets/site.css contém os estilos e os ajustes para celular.
+assets/site.js controla o menu, o carrossel, as fotos, as datas e as consultas.
+assets/fotos contém as 15 fotografias e as versões menores para telas compactas.
+assets/fontes traz as fontes locais e suas licenças.
+assets/fontes-das-fotos.txt lista a origem de cada fotografia e as referências consultadas.
+
+Antes de publicar para o público
+
+• Confirme com a Engenhoca Real os telefones e o e-mail. O telefone de hospedagem divulgado pela Prefeitura de Serro foi configurado para abrir uma tentativa de contato no WhatsApp. A atividade da conta não foi verificada. O telefone do restaurante permanece com os oito dígitos divulgados. O e-mail vem do Tripadvisor.
+• O visitante revisa a mensagem e decide se quer enviá-la no aplicativo correspondente. Não há cobrança, consulta de estoque de quartos nem confirmação automática. O site não armazena os dados do formulário em servidor.
+• Confirme os direitos de uso das fotos. As duas imagens dos quartos mantêm as marcas do Restaurant Guru. Use os arquivos originais autorizados quando disponíveis.
+• Confira diárias, capacidade, comodidades, horários, políticas e cardápio com o estabelecimento antes de acrescentar essas informações.
+• A prévia tem noindex,nofollow. Quando a versão pública for aprovada e a indexação for desejada, remova a meta robots das seis páginas. Revise os contatos nos HTML e em assets/site.js.
+• Para hospedar em um servidor estático, envie os arquivos .html e a pasta assets para a raiz do site. A pasta deve abrir com index.html.
+
